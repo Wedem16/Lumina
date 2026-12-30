@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Lumina</string>
+
+    <!-- Camera UI Labels -->
+    <string name="mode_timelapse">TIME-LAPSE</string>
+    <string name="mode_slomo">SLO-MO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_portrait">PORTRAIT</string>
+    <string name="mode_square">SQUARE</string>
+    <string name="mode_pro">PRO</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_shutter">Take photo</string>
+    <string name="cd_record">Start or stop recording</string>
+    <string name="cd_pause_resume">Pause or resume recording</string>
+    <string name="cd_mic_toggle">Toggle microphone</string>
+    <string name="cd_video_snapshot">Capture still photo while recording</string>
+    <string name="cd_switch_camera">Switch front or back camera</string>
+    <string name="cd_flash">Toggle flash mode</string>
+    <string name="cd_filters">Toggle live filters</string>
+    <string name="cd_gallery">Open last captured media</string>
+    <string name="cd_drawer_toggle">Toggle camera controls</string>
+    <string name="cd_grid_toggle">Toggle rule of thirds grid</string>
+    <string name="cd_level_toggle">Toggle horizon level indicator</string>
+    <string name="cd_timer_toggle">Cycle self timer</string>
+    <string name="cd_aspect_ratio">Cycle aspect ratio</string>
+    <string name="cd_mirror_toggle">Toggle front camera mirror</string>
+    <string name="cd_stabilization">Cycle EIS and OIS stabilization</string>
+    <string name="cd_ae_af_lock">Toggle AE and AF lock</string>
+    <string name="cd_hardware_info">View camera hardware specs</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_share">Share media</string>
+    <string name="cd_delete">Delete media</string>
+    <string name="cd_open_gallery">Open in Photos</string>
+    <string name="cd_save_copy">Save filtered copy</string>
+
+    <!-- Permission & Empty States -->
+    <string name="permission_title">Camera Access Needed</string>
+    <string name="permission_subtitle">Lumina needs camera permission to show real-time filters, record high-FPS video, and save media straight to your gallery.</string>
+    <string name="permission_action">Allow Camera</string>
+    <string name="permission_settings">Open Settings</string>
+    <string name="photo_saved">Saved to Gallery</string>
+    <string name="video_saved">Video saved to Gallery</string>
+    <string name="photo_save_failed">Could not save photo</string>
+</resources>

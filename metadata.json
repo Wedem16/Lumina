@@ -1,0 +1,6 @@
+{
+  "name": "Lumina",
+  "description": "iPhone-inspired real-time filter camera tuned for Honor VKJ-NX9 optics with instant gallery save.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
